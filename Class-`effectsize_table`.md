@@ -44,6 +44,7 @@ The following attributes are mandatory:
 - `alternative` `[character]`
 - `approximate` `[logical]`: is the effect size itself only an approximate? E.g., all the `F_to_*` function have this set to `TRUE`. Some of the `eta_square()` options / models set this to `FALSE`.
 
+Can also add `table_footer` `[character]` with any additional information to be presented to the user when printing. Use sparingly. 
 
 ### Case specific attributes
 
